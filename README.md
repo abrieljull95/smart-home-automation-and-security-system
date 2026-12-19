@@ -7,4 +7,7 @@ During this project I used tools like Tikercad and the Tech Core Kit to build th
 My biggest challenge was setting up a humidity sensor. I had attempted and managed to install it and program the code, although the serial monitor did not reflect my intent.
 
 
+
 C:\Users\abrie\Downloads\Presentation_CEIS101_Final.pptx
+
+https://abrieljull95.wixsite.com/my-site
